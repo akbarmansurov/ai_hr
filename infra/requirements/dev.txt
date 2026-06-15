@@ -29,11 +29,13 @@ argon2-cffi-bindings==25.1.0
     # via argon2-cffi
 asgiref==3.11.1
     # via -r base.in
+ast-serialize==0.5.0
+    # via mypy
 asyncpg==0.31.0
     # via -r base.in
 billiard==4.2.4
     # via celery
-black==26.3.1
+black==26.5.1
     # via -r dev.in
 blinker==1.9.0
     # via fastapi-mail
@@ -71,7 +73,7 @@ click-repl==0.3.0
     # via celery
 coverage[toml]==7.13.3
     # via pytest-cov
-cryptography==46.0.7
+cryptography==47.0.0
     # via
     #   fastapi-mail
     #   google-auth
@@ -85,25 +87,25 @@ email-validator==2.3.0
     # via
     #   -r base.in
     #   fastapi-mail
-fastapi==0.136.0
+fastapi==0.137.0
     # via -r base.in
-fastapi-mail==1.6.2
+fastapi-mail==1.6.4
     # via -r base.in
 filelock==3.20.3
     # via virtualenv
-google-api-core==2.30.3
+google-api-core==2.31.0
     # via -r base.in
 google-auth[requests]==2.49.2
     # via
     #   google-api-core
     #   google-genai
-google-genai==1.73.1
+google-genai==2.8.0
     # via -r base.in
 googleapis-common-protos==1.74.0
     # via google-api-core
 greenlet==3.3.2
     # via sqlalchemy
-gunicorn==25.3.0
+gunicorn==26.0.0
     # via -r base.in
 h11==0.16.0
     # via
@@ -114,6 +116,7 @@ httpcore==1.0.9
 httpx==0.28.1
     # via
     #   -r dev.in
+    #   fastapi-mail
     #   google-genai
 identify==2.6.16
     # via pre-commit
@@ -129,7 +132,7 @@ jinja2==3.1.6
     # via fastapi-mail
 kombu==5.6.2
     # via celery
-librt==0.8.1
+librt==0.11.0
     # via mypy
 mako==1.3.11
     # via alembic
@@ -137,7 +140,7 @@ markupsafe==3.0.3
     # via
     #   jinja2
     #   mako
-mypy==1.20.1
+mypy==2.1.0
     # via -r dev.in
 mypy-extensions==1.1.0
     # via
@@ -169,7 +172,7 @@ pluggy==1.6.0
     # via
     #   pytest
     #   pytest-cov
-pre-commit==4.5.1
+pre-commit==4.6.0
     # via -r dev.in
 prompt-toolkit==3.0.52
     # via click-repl
@@ -186,33 +189,33 @@ pyasn1-modules==0.4.2
     # via google-auth
 pycparser==3.0
     # via cffi
-pydantic==2.13.2
+pydantic==2.13.4
     # via
     #   -r base.in
     #   fastapi
     #   fastapi-mail
     #   google-genai
     #   pydantic-settings
-pydantic-core==2.46.2
+pydantic-core==2.46.4
     # via pydantic
-pydantic-settings==2.13.1
+pydantic-settings==2.14.1
     # via
     #   -r base.in
     #   fastapi-mail
 pygments==2.20.0
     # via pytest
-pyjwt==2.12.1
+pyjwt==2.13.0
     # via -r base.in
 pyproject-hooks==1.2.0
     # via
     #   build
     #   pip-tools
-pytest==9.0.3
+pytest==9.1.0
     # via
     #   -r dev.in
     #   pytest-asyncio
     #   pytest-cov
-pytest-asyncio==1.3.0
+pytest-asyncio==1.4.0
     # via -r dev.in
 pytest-cov==7.1.0
     # via -r dev.in
@@ -222,13 +225,13 @@ python-dotenv==1.2.2
     # via
     #   -r base.in
     #   pydantic-settings
-python-multipart==0.0.26
+python-multipart==0.0.32
     # via -r base.in
 pytokens==0.4.1
     # via black
 pyyaml==6.0.3
     # via pre-commit
-redis==7.4.0
+redis==8.0.0
     # via -r base.in
 regex==2025.11.3
     # via fastapi-mail
@@ -241,12 +244,12 @@ six==1.17.0
     # via python-dateutil
 sniffio==1.3.1
     # via google-genai
-sqlalchemy==2.0.49
+sqlalchemy==2.0.50
     # via
     #   -r base.in
     #   alembic
     #   alembic-postgresql-enum
-starlette==0.50.0
+starlette==1.3.1
     # via
     #   fastapi
     #   fastapi-mail
@@ -254,9 +257,9 @@ tenacity==9.1.4
     # via google-genai
 types-passlib==1.7.7.20260211
     # via -r dev.in
-types-pyyaml==6.0.12.20260408
+types-pyyaml==6.0.12.20260518
     # via -r dev.in
-types-requests==2.33.0.20260408
+types-requests==2.33.0.20260518
     # via -r dev.in
 types-ujson==5.10.0.20250822
     # via -r dev.in
@@ -286,7 +289,7 @@ urllib3==2.6.3
     #   types-requests
 uuid6==2025.0.1
     # via -r base.in
-uvicorn==0.44.0
+uvicorn==0.49.0
     # via -r base.in
 vine==5.1.0
     # via
